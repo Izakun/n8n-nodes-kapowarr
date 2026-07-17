@@ -16,7 +16,7 @@ export class Kapowarr implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Kapowarr',
 		name: 'kapowarr',
-		icon: { light: 'file:kapowarr.svg', dark: 'file:kapowarr.svg' },
+		icon: { light: 'file:kapowarr.svg', dark: 'file:kapowarr.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
